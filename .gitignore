@@ -1,0 +1,15 @@
+# Backups gerados por backup.sh
+backup_*.tar.gz
+
+# Logs
+*.log
+
+# Arquivos temporarios e de troca
+*.tmp
+*.bak
+*.swp
+*~
+
+# Metadados de sistema de arquivos
+.DS_Store
+Thumbs.db
